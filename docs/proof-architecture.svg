@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 552" width="1040" height="552" role="img" aria-label="Lean 4 formalization architecture for Noncommutative Cone Stability">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .title { font: 700 19px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 13px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #64748b; }
+      .box-title { font: 700 13.8px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #0f172a; }
+      .box-sub { font: 400 12px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #475569; }
+      .box-file { font: 600 11px Consolas, Menlo, monospace; fill: #64748b; }
+      .thm-title { font: 700 15px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #ffffff; }
+      .thm-sub { font: 400 12.2px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .track-left { font: 700 11px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: 0.06em; fill: #2563eb; }
+      .track-right { font: 700 11px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: 0.06em; fill: #b45309; }
+      .arrow { stroke: #94a3b8; stroke-width: 1.8; fill: none; }
+      .arrow-blue { stroke: #3b82f6; stroke-width: 1.8; fill: none; }
+      .arrow-dashed { stroke: #94a3b8; stroke-width: 1.8; stroke-dasharray: 5 4; fill: none; }
+    </style>
+    <marker id="ah" markerWidth="6" markerHeight="4.6" refX="5.4" refY="2.3" orient="auto">
+      <polygon points="0 0, 6 2.3, 0 4.6" fill="#94a3b8"/>
+    </marker>
+    <marker id="ah-blue" markerWidth="6" markerHeight="4.6" refX="5.4" refY="2.3" orient="auto">
+      <polygon points="0 0, 6 2.3, 0 4.6" fill="#3b82f6"/>
+    </marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <rect class="bg" fill="#ffffff" x="0" y="0" width="1040" height="552" rx="14" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="520" y="36" text-anchor="middle" class="title" fill="#0f172a" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Noncommutative Cone Stability — Lean 4 Architecture</text>
+  <text x="520" y="56" text-anchor="middle" class="subtitle" fill="#64748b" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400">318 Lean files · 207 audited declarations · Lean 4.19.0 &amp; Mathlib v4.19.0 · standard axioms only</text>
+
+  <g filter="url(#shadow)">
+    <rect x="210" y="74" width="620" height="60" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="520" y="98" text-anchor="middle" class="box-title" fill="#0f172a" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700">Equal-Sum Distance Formula &amp; Positive Contractive Retraction</text>
+    <text x="520" y="118" text-anchor="middle" class="box-file" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="600">Relations.lean · Retract.lean · ChordsLimit.lean</text>
+  </g>
+
+  <rect x="28" y="164" width="480" height="244" rx="12" fill="#f8fbff" stroke="#bfdbfe" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="44" y="183" text-anchor="start" class="track-left" fill="#2563eb" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">UNCONDITIONAL MATRIX &amp; GRAPH CORE</text>
+
+  <rect x="532" y="164" width="480" height="244" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="996" y="183" text-anchor="end" class="track-right" fill="#b45309" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">INTERFACES &amp; PAPER REFINEMENTS</text>
+
+  <g filter="url(#shadow)">
+    <rect x="44" y="196" width="448" height="90" rx="10" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.5"/>
+    <text x="268" y="220" text-anchor="middle" class="box-title" fill="#0f172a" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700">1. Low-Order Separation &amp; Clifford Ladder</text>
+    <text x="268" y="240" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">M₂ in [(5+√15)/8, 4451/3353] · D₅ &gt; 1 · d₁* ∈ {4, 5}</text>
+    <text x="268" y="257" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Six Clifford levels to (1+√2)/2 · asymptotic lim inf ≥ 3</text>
+    <text x="268" y="276" text-anchor="middle" class="box-file" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="600">Envelope.lean · PanelRoots.lean · SimplexResults.lean</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="44" y="302" width="448" height="90" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="268" y="326" text-anchor="middle" class="box-title" fill="#0f172a" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700">2. Ramanujan Graphs &amp; All-Order Mₙ(ℂ) Bounds</text>
+    <text x="268" y="346" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">2-lifts, interlacing, Hall–König · 24/16/12/36-port flows</text>
+    <text x="268" y="363" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Unconditional K_sa, K_+, C_signed, C_Busch on Mₙ(ℂ)</text>
+    <text x="268" y="382" text-anchor="middle" class="box-file" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="600">Ramanujan.lean · SharpRoot.lean · AllOrders.lean</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="548" y="196" width="448" height="90" rx="10" fill="#fefce8" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="772" y="220" text-anchor="middle" class="box-title" fill="#0f172a" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700">3. General C*-Algebra Trace-Layer Interfaces</text>
+    <text x="772" y="240" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Conditional check over trace-layer duality, HJX</text>
+    <text x="772" y="257" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">reduction, regular layers &amp; order-interval bounds</text>
+    <text x="772" y="276" text-anchor="middle" class="box-file" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="600">SharpBounds.lean · SkewTower.lean · State.lean</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="548" y="302" width="448" height="90" rx="10" fill="#fefce8" stroke="#d97706" stroke-width="1.5"/>
+    <text x="772" y="326" text-anchor="middle" class="box-title" fill="#0f172a" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700">4. Finite-Dim Refinements (Conditional / Paper)</text>
+    <text x="772" y="346" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">D₄ ≤ 4/3 unconditional; 7997/6000 via window cover</text>
+    <text x="772" y="363" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">D₄ ≤ 1327/1000 &amp; strengthened D₆ proved in paper</text>
+    <text x="772" y="382" text-anchor="middle" class="box-file" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="600">CycleBounds.lean · CycleResults.lean · FlagCeiling.lean</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="28" y="442" width="560" height="82" rx="12" fill="#1e3a8a" stroke="#1e40af" stroke-width="1.6"/>
+    <text x="308" y="472" text-anchor="middle" class="thm-title" fill="#ffffff" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Audit.lean — 207 / 207 Audited Declarations</text>
+    <text x="308" y="496" text-anchor="middle" class="thm-sub" fill="#cbd5e1" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="400">0 sorry · 0 custom axioms · propext, Classical.choice, Quot.sound</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="610" y="442" width="402" height="82" rx="12" fill="#334155" stroke="#475569" stroke-width="1.6"/>
+    <text x="811" y="472" text-anchor="middle" class="thm-title" fill="#ffffff" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Full Analytic Proofs in Paper (55 pp.)</text>
+    <text x="811" y="496" text-anchor="middle" class="thm-sub" fill="#cbd5e1" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="400">General nonunital/unital C* · HJX · D₄ &amp; D₆ refinements</text>
+  </g>
+
+  <path class="arrow" fill="none" stroke="#94a3b8" stroke-width="1.8" d="M 445 134 L 445 194" marker-end="url(#ah)"/>
+  <path class="arrow" fill="none" stroke="#94a3b8" stroke-width="1.8" d="M 595 134 L 595 194" marker-end="url(#ah)"/>
+
+  <path class="arrow-blue" fill="none" stroke="#3b82f6" stroke-width="1.8" d="M 268 286 L 268 300" marker-end="url(#ah-blue)"/>
+  <path class="arrow" fill="none" stroke="#94a3b8" stroke-width="1.8" d="M 772 286 L 772 300" marker-end="url(#ah)"/>
+
+  <path class="arrow-blue" fill="none" stroke="#3b82f6" stroke-width="1.8" d="M 268 392 L 268 440" marker-end="url(#ah-blue)"/>
+  <path class="arrow" fill="none" stroke="#94a3b8" stroke-width="1.8" d="M 660 392 L 660 420 L 460 420 L 460 440" marker-end="url(#ah)"/>
+  <path class="arrow-dashed" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5 4" d="M 811 392 L 811 440" marker-end="url(#ah)"/>
+</svg>
